@@ -1,12 +1,14 @@
 export const manifest = `{
   "manifest_version": 3,
   "name": "Auto Reloader Pro",
-  "version": "2.2.0",
-  "description": "Automatically reload browser tabs at custom intervals to keep sessions alive. Manual mode for a single tab or Auto-Detect mode to watch multiple sites.",
+  "version": "3.0.0",
+  "description": "Automatically reload browser tabs at custom intervals to keep sessions alive. Manual mode for a single tab or Auto-Detect mode with a custom watchlist.",
   "permissions": [
     "alarms",
     "storage",
-    "tabs",
+    "tabs"
+  ],
+  "optional_permissions": [
     "offscreen"
   ],
   "action": {
@@ -24,8 +26,6 @@ export const manifest = `{
     "128": "icons/icon128.png"
   },
   "background": {
-    "service_worker": "background.js",
-    "type": "module"
-  },
-  "minimum_chrome_version": "109"
+    "service_worker": "background.js"
+  }
 }`;
